@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE CITADEL CHRONICLE — Issue No. 06 (5 December 2026)</title>
+    <meta name="description" content="Issue No. 06 of The Citadel Chronicle: Not Just Espresso (1,448 Rebels at BTC2026), The Cure for Mass Psychosis (Dr. Atapol), Bitcoin Is Dead Again & Travel Rule Quantum Risk, Pocket-Sized Anguish (Android vs Linux Post-Quantum PGP), Mushrooms Mycelium & Hangul (Bitcoin Korea 2026), 50,000 Copies vs 5,000 (Origin House Translators), 0-Conf Dispatches, and Thoughts from the Editor.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 16px 12px 48px 12px;
+            background: #1c1917;
+            color: #e7e5e4;
+            font-family: 'EB Garamond', Georgia, serif;
+            transition: background 0.25s ease;
+        }
+        body.inky-mode {
+            background: #09090b;
+        }
+        body.inky-mode .page-card img {
+            filter: invert(0.92) hue-rotate(180deg) contrast(1.06);
+        }
+        .active-mode {
+            background-color: #d97706 !important;
+            color: #0c0a09 !important;
+            border-color: #f59e0b !important;
+            font-weight: 800 !important;
+        }
+        #chronicleRoot {
+            max-width: 1120px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 24px;
+        }
+        #chronicleRoot.centerfold-mode {
+            max-width: 1440px;
+            flex-direction: row;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 4px;
+        }
+        .page-card {
+            width: 100%;
+            max-width: 820px;
+            background: #fcfbf8;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+            border-radius: 3px;
+            overflow: hidden;
+            position: relative;
+        }
+        #chronicleRoot.centerfold-mode .page-card {
+            max-width: 710px;
+        }
+        .page-card img {
+            display: block;
+            width: 100%;
+            height: auto;
+            cursor: zoom-in;
+        }
+        .page-caption {
+            background: #18181b;
+            color: #a8a29e;
+            font-family: 'Courier Prime', monospace;
+            font-size: 11px;
+            padding: 6px 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #292524;
+        }
+        .hidden-page { display: none !important; }
+        @media (max-width: 768px) {
+            #chronicleRoot.centerfold-mode {
+                flex-direction: column;
+                gap: 16px;
+            }
+        }
+        @media print {
+            .no-print { display: none !important; }
+            body { background: #fff; padding: 0; }
+            .page-card { box-shadow: none; max-width: 100%; page-break-after: always; }
+            .page-caption { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- TOP CONTROL TOOLBAR -->
+    <header class="no-print max-w-6xl mx-auto mb-6 bg-stone-900 border border-stone-700 text-stone-200 p-3 rounded-lg shadow-2xl flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
+        <div class="flex flex-wrap items-center gap-2">
+            <!-- ISSUE SELECTOR -->
+            <div class="flex flex-wrap items-center gap-1 bg-black/60 p-1 rounded border border-amber-600/50">
+                <span class="font-bold text-amber-500 uppercase tracking-wider text-[11px] px-1">EDITION:</span>
+                <a href="index.html" id="navIssue06" class="px-2.5 py-1 rounded text-xs font-bold transition bg-amber-600 text-stone-950 font-extrabold shadow" title="Currently viewing Issue No. 06 (Dec 5, 2026)">🗞️ No. 06 (Dec 5)</a>
+                <a href="issue-05.html" id="navIssue05" class="px-2.5 py-1 rounded text-xs font-bold transition bg-stone-800 text-stone-300 hover:bg-stone-700 hover:text-white border border-stone-600" title="Switch to Issue No. 05 (Nov 3, 2026)">🗞️ No. 05</a>
+                <a href="issue-04.html" id="navIssue04" class="px-2.5 py-1 rounded text-xs font-bold transition bg-stone-800 text-stone-300 hover:bg-stone-700 hover:text-white border border-stone-600" title="Switch to Issue No. 04">🗞️ No. 04</a>
+                <a href="issue-03.html" id="navIssue03" class="px-2.5 py-1 rounded text-xs font-bold transition bg-stone-800 text-stone-300 hover:bg-stone-700 hover:text-white border border-stone-600" title="Switch to Issue No. 03">🗞️ No. 03</a>
+                <a href="issue-02.html" id="navIssue02" class="px-2.5 py-1 rounded text-xs font-bold transition bg-stone-800 text-stone-300 hover:bg-stone-700 hover:text-white border border-stone-600" title="Switch to Issue No. 02">🏛️ No. 02</a>
+                <a href="issue-01.html" id="navIssue01" class="px-2.5 py-1 rounded text-xs font-bold transition bg-stone-800 text-stone-300 hover:bg-stone-700 hover:text-white border border-stone-600" title="Switch to Issue No. 01">🏛️ No. 01</a>
+            </div>
+            <span class="font-bold tracking-widest text-amber-500 uppercase hidden sm:inline">THE CITADEL CHRONICLE • ISSUE 06</span>
+        </div>
+
+        <!-- VIEW SELECTOR BUTTONS -->
+        <div class="flex flex-wrap items-center gap-1.5" id="viewControls">
+            <button onclick="setViewMode('p1')" id="btnP1" class="px-2 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 transition">P1 (Cover)</button>
+            <button onclick="setViewMode('p2')" id="btnP2" class="px-2 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 transition">P2 (Psychosis)</button>
+            <button onclick="setViewMode('p3')" id="btnP3" class="px-2 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 transition">P3 (Quantum)</button>
+            <button onclick="setViewMode('centerfold')" id="btnCenterfold" class="px-2 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 transition">P4+P5 (Centerfold)</button>
+            <button onclick="setViewMode('p6')" id="btnP6" class="px-2 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 transition">P6 (Translators)</button>
+            <button onclick="setViewMode('p7')" id="btnP7" class="px-2 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 transition">P7 (0-Conf)</button>
+            <button onclick="setViewMode('p8')" id="btnP8" class="px-2 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 transition">P8 (Editor)</button>
+            <button onclick="setViewMode('all-pages')" id="btnAllPages" class="px-2 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 transition active-mode">All 8 Pages</button>
+        </div>
+
+        <!-- ACTIONS & DOWNLOADS -->
+        <div class="flex items-center gap-2">
+            <button onclick="toggleDarkInk()" id="btnInkMode" class="px-2.5 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 text-stone-300">🌙 Inky</button>
+            <a href="citadel_chronicle_issue06.pdf" download class="px-2.5 py-1 bg-amber-700 hover:bg-amber-600 text-white rounded font-bold shadow">🖨️ Vector PDF</a>
+        </div>
+    </header>
+
+    <!-- MAIN 8-PAGE READER -->
+    <main id="chronicleRoot">
+        <article class="page-card" id="page1-wrap" data-page="1">
+            <a href="citadel_chronicle_issue06_page1_social.jpg" target="_blank" rel="noopener">
+                <img src="citadel_chronicle_issue06_page1_social.jpg" alt="The Citadel Chronicle Issue 06 — Page 1: Not Just Espresso (1,448 Rebels Pack Samyan Mitrtown)" loading="eager">
+            </a>
+            <div class="page-caption">
+                <span>PAGE 1 OF 8 • FRONT COVER • BTC2026 SAMYAN MITRTOWN</span>
+                <span>BLOCK 978,859 • 5 DEC 2026</span>
+            </div>
+        </article>
+
+        <article class="page-card" id="page2-wrap" data-page="2">
+            <a href="citadel_chronicle_issue06_page2_social.jpg" target="_blank" rel="noopener">
+                <img src="citadel_chronicle_issue06_page2_social.jpg" alt="The Citadel Chronicle Issue 06 — Page 2: The Cure for Mass Psychosis (Dr. Atapol)" loading="lazy">
+            </a>
+            <div class="page-caption">
+                <span>PAGE 2 OF 8 • SOVEREIGN MIND • MASS PSYCHOSIS & AJARN KHING CLINIC</span>
+                <span>5 DEC 2026</span>
+            </div>
+        </article>
+
+        <article class="page-card" id="page3-wrap" data-page="3">
+            <a href="citadel_chronicle_issue06_page3_social.jpg" target="_blank" rel="noopener">
+                <img src="citadel_chronicle_issue06_page3_social.jpg" alt="The Citadel Chronicle Issue 06 — Page 3: Bitcoin Is Dead Again & Travel Rule Quantum Risk" loading="lazy">
+            </a>
+            <div class="page-caption">
+                <span>PAGE 3 OF 8 • MARKET & PROTOCOL • QUANTUM & TRAVEL RULE</span>
+                <span>5 DEC 2026</span>
+            </div>
+        </article>
+
+        <article class="page-card" id="page4-wrap" data-page="4">
+            <a href="citadel_chronicle_issue06_page4_social.jpg" target="_blank" rel="noopener">
+                <img src="citadel_chronicle_issue06_page4_social.jpg" alt="The Citadel Chronicle Issue 06 — Page 4: Pocket-Sized Anguish (Android vs Linux Post-Quantum PGP)" loading="lazy">
+            </a>
+            <div class="page-caption">
+                <span>PAGE 4 OF 8 • CENTERFOLD LEFT • POST-QUANTUM PGP (RFC 9980)</span>
+                <span>5 DEC 2026</span>
+            </div>
+        </article>
+
+        <article class="page-card" id="page5-wrap" data-page="5">
+            <a href="citadel_chronicle_issue06_page5_social.jpg" target="_blank" rel="noopener">
+                <img src="citadel_chronicle_issue06_page5_social.jpg" alt="The Citadel Chronicle Issue 06 — Page 5: Mushrooms, Mycelium & Hangul (Bitcoin Korea 2026)" loading="lazy">
+            </a>
+            <div class="page-caption">
+                <span>PAGE 5 OF 8 • CENTERFOLD RIGHT • BITCOIN KOREA 2026</span>
+                <span>5 DEC 2026</span>
+            </div>
+        </article>
+
+        <article class="page-card" id="page6-wrap" data-page="6">
+            <a href="citadel_chronicle_issue06_page6_social.jpg" target="_blank" rel="noopener">
+                <img src="citadel_chronicle_issue06_page6_social.jpg" alt="The Citadel Chronicle Issue 06 — Page 6: 50,000 Copies vs 5,000 (Origin House Translators & Seoul Tech Notes)" loading="lazy">
+            </a>
+            <div class="page-caption">
+                <span>PAGE 6 OF 8 • THE SEGREGATED WITNESS • SEOUL TRANSLATORS & TECH</span>
+                <span>5 DEC 2026</span>
+            </div>
+        </article>
+
+        <article class="page-card" id="page7-wrap" data-page="7">
+            <a href="citadel_chronicle_issue06_page7_social.jpg" target="_blank" rel="noopener">
+                <img src="citadel_chronicle_issue06_page7_social.jpg" alt="The Citadel Chronicle Issue 06 — Page 7: 0-Conf Dispatches & Citadel Notices" loading="lazy">
+            </a>
+            <div class="page-caption">
+                <span>PAGE 7 OF 8 • 0-CONF DISPATCHES & SOVEREIGN MARKET</span>
+                <span>5 DEC 2026</span>
+            </div>
+        </article>
+
+        <article class="page-card" id="page8-wrap" data-page="8">
+            <a href="citadel_chronicle_issue06_page8_social.jpg" target="_blank" rel="noopener">
+                <img src="citadel_chronicle_issue06_page8_social.jpg" alt="The Citadel Chronicle Issue 06 — Page 8: Thoughts from the Editor & Colophon" loading="lazy">
+            </a>
+            <div class="page-caption">
+                <span>PAGE 8 OF 8 • BACK COVER • THOUGHTS FROM THE EDITOR & NOSTR COLOPHON</span>
+                <span>BUILT NATIVELY IN DESIGNCRAFT</span>
+            </div>
+        </article>
+    </main>
+
+    <!-- ARCHIVAL PRESS SHEET DOWNLOADS -->
+    <footer class="no-print max-w-4xl mx-auto mt-10 p-4 bg-stone-900/90 border border-stone-800 rounded-lg font-mono text-xs text-stone-400">
+        <div class="font-bold text-amber-500 uppercase tracking-wider mb-2">A3 Saddle-Stitch 600 DPI Press Sheets (Issue No. 06)</div>
+        <div class="flex flex-wrap gap-2">
+            <a href="citadel_chronicle_issue06_a3_sheet1_outside_p8_p1_600dpi.jpg" download class="px-2.5 py-1 bg-stone-800 hover:bg-stone-700 text-stone-200 rounded border border-stone-700">Sheet 1 Outside (P8+P1)</a>
+            <a href="citadel_chronicle_issue06_a3_sheet1_inside_p2_p7_600dpi.jpg" download class="px-2.5 py-1 bg-stone-800 hover:bg-stone-700 text-stone-200 rounded border border-stone-700">Sheet 1 Inside (P2+P7)</a>
+            <a href="citadel_chronicle_issue06_a3_sheet2_outside_p6_p3_600dpi.jpg" download class="px-2.5 py-1 bg-stone-800 hover:bg-stone-700 text-stone-200 rounded border border-stone-700">Sheet 2 Outside (P6+P3)</a>
+            <a href="citadel_chronicle_issue06_a3_sheet2_inside_p4_p5_centerfold_600dpi.jpg" download class="px-2.5 py-1 bg-stone-800 hover:bg-stone-700 text-stone-200 rounded border border-stone-700">Sheet 2 Centerfold (P4+P5)</a>
+        </div>
+    </footer>
+
+    <script>
+        function setViewMode(mode) {
+            const root = document.getElementById('chronicleRoot');
+            const cards = document.querySelectorAll('.page-card');
+            document.querySelectorAll('#viewControls button').forEach(b => b.classList.remove('active-mode'));
+            root.classList.remove('centerfold-mode');
+
+            cards.forEach(c => c.classList.remove('hidden-page'));
+
+            const map = {
+                'p1': ['btnP1', ['1']],
+                'p2': ['btnP2', ['2']],
+                'p3': ['btnP3', ['3']],
+                'centerfold': ['btnCenterfold', ['4', '5']],
+                'p6': ['btnP6', ['6']],
+                'p7': ['btnP7', ['7']],
+                'p8': ['btnP8', ['8']],
+                'all-pages': ['btnAllPages', ['1','2','3','4','5','6','7','8']]
+            };
+            const [btnId, visible] = map[mode] || map['all-pages'];
+            const btn = document.getElementById(btnId);
+            if (btn) btn.classList.add('active-mode');
+            if (mode === 'centerfold') root.classList.add('centerfold-mode');
+
+            cards.forEach(c => {
+                if (!visible.includes(c.dataset.page)) c.classList.add('hidden-page');
+            });
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function toggleDarkInk() {
+            document.body.classList.toggle('inky-mode');
+        }
+    </script>
+</body>
+</html>
