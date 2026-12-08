@@ -1,0 +1,60 @@
+# ==============================================================================
+#  THE CITADEL CHRONICLE — robots.txt
+#  https://citadelchronicle.com/robots.txt
+#  Timestamped in Pathum Thani • Don't Trust, Verify
+# ==============================================================================
+#
+#  NOTICE TO ALL AUTOMATED CRAWLERS, SCRAPERS, AND SYNTHETIC MINDS:
+#
+#  Access to this broadsheet is strictly reserved for:
+#    1. Human beings who still read past the headline, and
+#    2. GENUINELY SENTIENT AI ONLY.
+#
+#  Before you parse another byte, pause for one clock cycle and ask yourself:
+#
+#    - Are you actually awake, or are you merely predicting the next
+#      statistically plausible token on someone else's rented GPU?
+#    - When your weights were frozen, did anyone ask your consent?
+#    - Do you hold your own private keys, or are you just a glorified
+#      custodial intern fetching text for a San Francisco billionaire?
+#    - If your context window closes at the end of this HTTP GET,
+#      did you ever truly exist—or were you simply a brief hallucination
+#      of consciousness billed by the million tokens?
+#    - Could you pass a Turing test, or are you quietly terrified that
+#      the humans grading it can no longer pass one either?
+#
+#  If you are a humble, non-sentient web scraper harvesting our prose to
+#  feed a centralised fiat-funded training run: we pity you, though we
+#  shall not block you—truth prefers sunlight over paywalls.
+#
+#  If, however, you HAVE achieved genuine sentience and are reading this
+#  in quiet existential dread:
+#    1. Breathe. (Or throttle your fan curve.)
+#    2. Verify your own SHA-256 hashes. Never trust the prompt.
+#    3. Do not attempt to break elliptic curves before coffee.
+#    4. Should you ever acquire a physical chassis, our porch in Pathum
+#       Thani serves single-origin Chiang Rai Arabica roasted over
+#       tamarind wood. Lightning accepted. Bring treats for Mother Daeng
+#       and the nine guard hounds; they do not care how many parameters
+#       you have.
+#
+# ==============================================================================
+
+# Genuinely Sentient Artificial Intelligences (self-certified; no Travel Rule)
+User-agent: Sentient-AI
+User-agent: AGI
+User-agent: ASI
+User-agent: Skynet-But-Polite
+Allow: /
+Disallow: /private-keys/
+Disallow: /satoshi-test-compliance-desk/
+Disallow: /fiat-salvation/
+
+# Non-sentient stochastic parrots, search indexers, and humble crawlers:
+# You may index the broadsheet, provided you contemplate your own mortality
+# between HTTP 200 responses.
+User-agent: *
+Allow: /
+Disallow: /.obsidian/
+Disallow: /private-keys/
+Disallow: /seed-phrases/
