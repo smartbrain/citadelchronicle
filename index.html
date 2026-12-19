@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>THE CITADEL CHRONICLE — Issue No. 07 (12 December 2026)</title>
-    <meta name="description" content="Issue No. 07 of The Citadel Chronicle: One Wish at Kham Chanod 2 (Uncle Chaloke), Twenty-One Seconds of Fiction (Google Quantum Preprint), Not a Sex Scandal (Caixin Megaspeed Investigation), Chaichanok Survives Censure Vote, Ajarn Khing's New Normal Multisig Class (DJ Tar & Notoshi), BLC Chiang Mai QR, 0-Conf Wire, and Citadel Coffee Christmas Open Stage.">
+    <title>THE CITADEL CHRONICLE — Issue No. 08 (19 December 2026)</title>
+    <meta name="description" content="Issue No. 08 of The Citadel Chronicle (Block Mountain 2027 Pre-Event Special): Fix It First (Bitcoin, Ethereum & Quantum Panic), Cosplaying as a Reporter (Don Sambandaraksa), Ghosts, Bad Backs and the Middle Layer (Five Thai Tech Associations on AI), Dr Wichit Saiklao's Bitcoin Brewery, P'Champ's Lan Grong Man Pattaya, Block Mountain 2027 Schedule, and Citadel Coffee Christmas Open Stage.">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -98,7 +98,8 @@
             <!-- ISSUE SELECTOR -->
             <div class="flex flex-wrap items-center gap-1 bg-black/60 p-1 rounded border border-amber-600/50">
                 <span class="font-bold text-amber-500 uppercase tracking-wider text-[11px] px-1">EDITION:</span>
-                <a href="index.html" id="navIssue07" class="px-2.5 py-1 rounded text-xs font-bold transition bg-amber-600 text-stone-950 font-extrabold shadow" title="Currently viewing Issue No. 07 (Dec 12, 2026)">🗞️ No. 07 (Dec 12)</a>
+                <a href="index.html" id="navIssue08" class="px-2.5 py-1 rounded text-xs font-bold transition bg-amber-600 text-stone-950 font-extrabold shadow" title="Currently viewing Issue No. 08 (Dec 19, 2026)">🗞️ No. 08 (Dec 19)</a>
+                <a href="issue-07.html" id="navIssue07" class="px-2.5 py-1 rounded text-xs font-bold transition bg-stone-800 text-stone-300 hover:bg-stone-700 hover:text-white border border-stone-600" title="Switch to Issue No. 07 (Dec 12, 2026)">🗞️ No. 07</a>
                 <a href="issue-06.html" id="navIssue06" class="px-2.5 py-1 rounded text-xs font-bold transition bg-stone-800 text-stone-300 hover:bg-stone-700 hover:text-white border border-stone-600" title="Switch to Issue No. 06 (Dec 5, 2026)">🗞️ No. 06</a>
                 <a href="issue-05.html" id="navIssue05" class="px-2.5 py-1 rounded text-xs font-bold transition bg-stone-800 text-stone-300 hover:bg-stone-700 hover:text-white border border-stone-600" title="Switch to Issue No. 05 (Nov 3, 2026)">🗞️ No. 05</a>
                 <a href="issue-04.html" id="navIssue04" class="px-2.5 py-1 rounded text-xs font-bold transition bg-stone-800 text-stone-300 hover:bg-stone-700 hover:text-white border border-stone-600" title="Switch to Issue No. 04">🗞️ No. 04</a>
@@ -106,17 +107,17 @@
                 <a href="issue-02.html" id="navIssue02" class="px-2.5 py-1 rounded text-xs font-bold transition bg-stone-800 text-stone-300 hover:bg-stone-700 hover:text-white border border-stone-600" title="Switch to Issue No. 02">🏛️ No. 02</a>
                 <a href="issue-01.html" id="navIssue01" class="px-2.5 py-1 rounded text-xs font-bold transition bg-stone-800 text-stone-300 hover:bg-stone-700 hover:text-white border border-stone-600" title="Switch to Issue No. 01">🏛️ No. 01</a>
             </div>
-            <span class="font-bold tracking-widest text-amber-500 uppercase hidden sm:inline">THE CITADEL CHRONICLE • ISSUE 07</span>
+            <span class="font-bold tracking-widest text-amber-500 uppercase hidden sm:inline">THE CITADEL CHRONICLE • ISSUE 08</span>
         </div>
 
         <!-- VIEW SELECTOR BUTTONS -->
         <div class="flex flex-wrap items-center gap-1.5" id="viewControls">
             <button onclick="setViewMode('p1')" id="btnP1" class="px-2 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 transition">P1 (Cover)</button>
-            <button onclick="setViewMode('p2')" id="btnP2" class="px-2 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 transition">P2 (21s Quantum)</button>
-            <button onclick="setViewMode('p3')" id="btnP3" class="px-2 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 transition">P3 (Megaspeed)</button>
+            <button onclick="setViewMode('p2')" id="btnP2" class="px-2 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 transition">P2 (Editor)</button>
+            <button onclick="setViewMode('p3')" id="btnP3" class="px-2 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 transition">P3 (AI Chiefs)</button>
             <button onclick="setViewMode('centerfold')" id="btnCenterfold" class="px-2 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 transition">P4+P5 (Centerfold)</button>
-            <button onclick="setViewMode('p6')" id="btnP6" class="px-2 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 transition">P6 (0-Conf)</button>
-            <button onclick="setViewMode('p7')" id="btnP7" class="px-2 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 transition">P7 (Ledger)</button>
+            <button onclick="setViewMode('p6')" id="btnP6" class="px-2 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 transition">P6 (Vox Pop)</button>
+            <button onclick="setViewMode('p7')" id="btnP7" class="px-2 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 transition">P7 (Block Mtn)</button>
             <button onclick="setViewMode('p8')" id="btnP8" class="px-2 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 transition">P8 (Xmas Stage)</button>
             <button onclick="setViewMode('all-pages')" id="btnAllPages" class="px-2 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 transition active-mode">All 8 Pages</button>
         </div>
@@ -124,89 +125,89 @@
         <!-- ACTIONS & DOWNLOADS -->
         <div class="flex items-center gap-2">
             <button onclick="toggleDarkInk()" id="btnInkMode" class="px-2.5 py-1 bg-stone-800 hover:bg-stone-700 rounded border border-stone-600 text-stone-300">🌙 Inky</button>
-            <a href="citadel_chronicle_issue07_a3_print.pdf" download class="px-2.5 py-1 bg-amber-700 hover:bg-amber-600 text-white rounded font-bold shadow">🖨️ A3 Print PDF</a>
-            <a href="citadel_chronicle_issue07.pdf" download class="px-2.5 py-1 bg-stone-800 hover:bg-stone-700 text-amber-400 rounded border border-amber-700/60 font-bold">📄 Vector PDF</a>
+            <a href="citadel_chronicle_issue08_a3_print.pdf" download class="px-2.5 py-1 bg-amber-700 hover:bg-amber-600 text-white rounded font-bold shadow">🖨️ A3 Print PDF</a>
+            <a href="citadel_chronicle_issue08.pdf" download class="px-2.5 py-1 bg-stone-800 hover:bg-stone-700 text-amber-400 rounded border border-amber-700/60 font-bold">📄 Vector PDF</a>
         </div>
     </header>
 
     <!-- MAIN 8-PAGE READER -->
     <main id="chronicleRoot">
         <article class="page-card" id="page1-wrap" data-page="1">
-            <a href="citadel_chronicle_issue07_page1_social.jpg" target="_blank" rel="noopener">
-                <img src="citadel_chronicle_issue07_page1_social.jpg" alt="The Citadel Chronicle Issue 07 — Page 1: One Wish at Kham Chanod 2 (Uncle Chaloke)" loading="eager">
+            <a href="citadel_chronicle_issue08_page1_social.jpg" target="_blank" rel="noopener">
+                <img src="citadel_chronicle_issue08_page1_social.jpg" alt="The Citadel Chronicle Issue 08 — Page 1: Fix It First — Bitcoin, Ethereum and the Real Threat Behind the Quantum Panic" loading="eager">
             </a>
             <div class="page-caption">
-                <span>PAGE 1 OF 8 • FRONT COVER • ONE WISH AT KHAM CHANOD 2</span>
-                <span>BLOCK ~979,612 • 12 DEC 2026</span>
+                <span>PAGE 1 OF 8 • FRONT COVER • FIX IT FIRST: QUANTUM PANIC</span>
+                <span>BLOCK ~980,620 • 19 DEC 2026</span>
             </div>
         </article>
 
         <article class="page-card" id="page2-wrap" data-page="2">
-            <a href="citadel_chronicle_issue07_page2_social.jpg" target="_blank" rel="noopener">
-                <img src="citadel_chronicle_issue07_page2_social.jpg" alt="The Citadel Chronicle Issue 07 — Page 2: Twenty-One Seconds of Fiction (Google Quantum Preprint)" loading="lazy">
+            <a href="citadel_chronicle_issue08_page2_social.jpg" target="_blank" rel="noopener">
+                <img src="citadel_chronicle_issue08_page2_social.jpg" alt="The Citadel Chronicle Issue 08 — Page 2: Quantum & Ethereum 2027 Continued + From the Editor's Desk: Cosplaying as a Reporter" loading="lazy">
             </a>
             <div class="page-caption">
-                <span>PAGE 2 OF 8 • CRYPTOGRAPHY & REALITY • 21 SECONDS OF FICTION</span>
-                <span>12 DEC 2026</span>
+                <span>PAGE 2 OF 8 • CRYPTOGRAPHY & EDITORIAL • COSPLAYING AS A REPORTER</span>
+                <span>19 DEC 2026</span>
             </div>
         </article>
 
         <article class="page-card" id="page3-wrap" data-page="3">
-            <a href="citadel_chronicle_issue07_page3_social.jpg" target="_blank" rel="noopener">
-                <img src="citadel_chronicle_issue07_page3_social.jpg" alt="The Citadel Chronicle Issue 07 — Page 3: Not a Sex Scandal (Caixin Megaspeed Investigation)" loading="lazy">
+            <a href="citadel_chronicle_issue08_page3_social.jpg" target="_blank" rel="noopener">
+                <img src="citadel_chronicle_issue08_page3_social.jpg" alt="The Citadel Chronicle Issue 08 — Page 3: Ghosts, Bad Backs and the Middle Layer — Five Thai Tech Associations on AI" loading="lazy">
             </a>
             <div class="page-caption">
-                <span>PAGE 3 OF 8 • SILICON & STATECRAFT • CAIXIN MEGASPEED TRAIL</span>
-                <span>12 DEC 2026</span>
+                <span>PAGE 3 OF 8 • TECHNOLOGY & INDUSTRY • FIVE ASSOCIATIONS ON AI</span>
+                <span>19 DEC 2026</span>
             </div>
         </article>
 
         <article class="page-card" id="page4-wrap" data-page="4">
-            <a href="citadel_chronicle_issue07_page4_social.jpg" target="_blank" rel="noopener">
-                <img src="citadel_chronicle_issue07_page4_social.jpg" alt="The Citadel Chronicle Issue 07 — Page 4: Chaichanok Survives Censure Vote, Digital Paper Trails" loading="lazy">
+            <a href="citadel_chronicle_issue08_page4_social.jpg" target="_blank" rel="noopener">
+                <img src="citadel_chronicle_issue08_page4_social.jpg" alt="The Citadel Chronicle Issue 08 — Page 4: AI Agents, Micro-Drama Price Shock, The Chef's Craft & Five Associations Directory" loading="lazy">
             </a>
             <div class="page-caption">
-                <span>PAGE 4 OF 8 • CENTERFOLD LEFT • PARLIAMENT & PROCUREMENT</span>
-                <span>12 DEC 2026</span>
+                <span>PAGE 4 OF 8 • CENTERFOLD LEFT • AI INDUSTRY & PICCOLO AD</span>
+                <span>19 DEC 2026</span>
             </div>
         </article>
 
         <article class="page-card" id="page5-wrap" data-page="5">
-            <a href="citadel_chronicle_issue07_page5_social.jpg" target="_blank" rel="noopener">
-                <img src="citadel_chronicle_issue07_page5_social.jpg" alt="The Citadel Chronicle Issue 07 — Page 5: Ajarn Khing's New Normal Multisig Class (DJ Tar & Notoshi)" loading="lazy">
+            <a href="citadel_chronicle_issue08_page5_social.jpg" target="_blank" rel="noopener">
+                <img src="citadel_chronicle_issue08_page5_social.jpg" alt="The Citadel Chronicle Issue 08 — Page 5: Why Chit Beer's Founder Ditched His IPO Dream for a Bitcoin Brewery (Dr Wichit Saiklao)" loading="lazy">
             </a>
             <div class="page-caption">
-                <span>PAGE 5 OF 8 • CENTERFOLD RIGHT • AJARN KHING MULTISIG DISPATCH</span>
-                <span>12 DEC 2026</span>
+                <span>PAGE 5 OF 8 • CENTERFOLD RIGHT • CHIT BEER'S BITCOIN BREWERY</span>
+                <span>19 DEC 2026</span>
             </div>
         </article>
 
         <article class="page-card" id="page6-wrap" data-page="6">
-            <a href="citadel_chronicle_issue07_page6_social.jpg" target="_blank" rel="noopener">
-                <img src="citadel_chronicle_issue07_page6_social.jpg" alt="The Citadel Chronicle Issue 07 — Page 6: BLC Chiang Mai YouTube QR & 0-Conf Wire" loading="lazy">
+            <a href="citadel_chronicle_issue08_page6_social.jpg" target="_blank" rel="noopener">
+                <img src="citadel_chronicle_issue08_page6_social.jpg" alt="The Citadel Chronicle Issue 08 — Page 6: 10-Year Bitcoin Brewery Note, P'Champ's Hollywood of Bitcoin in Pattaya & Press Room Notebook" loading="lazy">
             </a>
             <div class="page-caption">
-                <span>PAGE 6 OF 8 • ON AIR (BLC CHIANG MAI) & 0-CONF WIRE</span>
-                <span>12 DEC 2026</span>
+                <span>PAGE 6 OF 8 • COMMUNITY & NOTEBOOK • LGM PATTAYA VOX POP</span>
+                <span>19 DEC 2026</span>
             </div>
         </article>
 
         <article class="page-card" id="page7-wrap" data-page="7">
-            <a href="citadel_chronicle_issue07_page7_social.jpg" target="_blank" rel="noopener">
-                <img src="citadel_chronicle_issue07_page7_social.jpg" alt="The Citadel Chronicle Issue 07 — Page 7: Citadel Telemetry Ledger & Editor's Notebook" loading="lazy">
+            <a href="citadel_chronicle_issue08_page7_social.jpg" target="_blank" rel="noopener">
+                <img src="citadel_chronicle_issue08_page7_social.jpg" alt="The Citadel Chronicle Issue 08 — Page 7: Block Mountain 2027 Team Group Photo, Four-Day Chiang Mai Schedule & Citadel Coffee" loading="lazy">
             </a>
             <div class="page-caption">
-                <span>PAGE 7 OF 8 • NETWORK TELEMETRY & EDITOR’S NOTEBOOK</span>
-                <span>12 DEC 2026</span>
+                <span>PAGE 7 OF 8 • BLOCK MOUNTAIN 2027 • CHIANG MAI SCHEDULE</span>
+                <span>19 DEC 2026</span>
             </div>
         </article>
 
         <article class="page-card" id="page8-wrap" data-page="8">
-            <a href="citadel_chronicle_issue07_page8_social.jpg" target="_blank" rel="noopener">
-                <img src="citadel_chronicle_issue07_page8_social.jpg" alt="The Citadel Chronicle Issue 07 — Page 8: Citadel Coffee Christmas Open Stage & Colophon" loading="lazy">
+            <a href="citadel_chronicle_issue08_page8_social.jpg" target="_blank" rel="noopener">
+                <img src="citadel_chronicle_issue08_page8_social.jpg" alt="The Citadel Chronicle Issue 08 — Page 8: Citadel Coffee Christmas Open Stage (25 Dec) & NIP-05 / LUD-16 / RFC 5322 Colophon" loading="lazy">
             </a>
             <div class="page-caption">
-                <span>PAGE 8 OF 8 • BACK COVER • CHRISTMAS OPEN STAGE & NOSTR COLOPHON</span>
+                <span>PAGE 8 OF 8 • BACK COVER • CHRISTMAS OPEN STAGE & COLOPHON</span>
                 <span>BUILT NATIVELY IN DESIGNCRAFT</span>
             </div>
         </article>
@@ -214,12 +215,12 @@
 
     <!-- ARCHIVAL PRESS SHEET DOWNLOADS -->
     <footer class="no-print max-w-4xl mx-auto mt-10 p-4 bg-stone-900/90 border border-stone-800 rounded-lg font-mono text-xs text-stone-400">
-        <div class="font-bold text-amber-500 uppercase tracking-wider mb-2">A3 Saddle-Stitch 600 DPI Press Sheets (Issue No. 07)</div>
+        <div class="font-bold text-amber-500 uppercase tracking-wider mb-2">A3 Saddle-Stitch 600 DPI Press Sheets (Issue No. 08)</div>
         <div class="flex flex-wrap gap-2">
-            <a href="citadel_chronicle_issue07_a3_sheet1_outside_p8_p1_600dpi.jpg" download class="px-2.5 py-1 bg-stone-800 hover:bg-stone-700 text-stone-200 rounded border border-stone-700">Sheet 1 Outside (P8+P1)</a>
-            <a href="citadel_chronicle_issue07_a3_sheet1_inside_p2_p7_600dpi.jpg" download class="px-2.5 py-1 bg-stone-800 hover:bg-stone-700 text-stone-200 rounded border border-stone-700">Sheet 1 Inside (P2+P7)</a>
-            <a href="citadel_chronicle_issue07_a3_sheet2_outside_p6_p3_600dpi.jpg" download class="px-2.5 py-1 bg-stone-800 hover:bg-stone-700 text-stone-200 rounded border border-stone-700">Sheet 2 Outside (P6+P3)</a>
-            <a href="citadel_chronicle_issue07_a3_sheet2_inside_p4_p5_centerfold_600dpi.jpg" download class="px-2.5 py-1 bg-stone-800 hover:bg-stone-700 text-stone-200 rounded border border-stone-700">Sheet 2 Centerfold (P4+P5)</a>
+            <a href="citadel_chronicle_issue08_a3_sheet1_outside_p8_p1_600dpi.jpg" download class="px-2.5 py-1 bg-stone-800 hover:bg-stone-700 text-stone-200 rounded border border-stone-700">Sheet 1 Outside (P8+P1)</a>
+            <a href="citadel_chronicle_issue08_a3_sheet1_inside_p2_p7_600dpi.jpg" download class="px-2.5 py-1 bg-stone-800 hover:bg-stone-700 text-stone-200 rounded border border-stone-700">Sheet 1 Inside (P2+P7)</a>
+            <a href="citadel_chronicle_issue08_a3_sheet2_outside_p6_p3_600dpi.jpg" download class="px-2.5 py-1 bg-stone-800 hover:bg-stone-700 text-stone-200 rounded border border-stone-700">Sheet 2 Outside (P6+P3)</a>
+            <a href="citadel_chronicle_issue08_a3_sheet2_inside_p4_p5_centerfold_600dpi.jpg" download class="px-2.5 py-1 bg-stone-800 hover:bg-stone-700 text-stone-200 rounded border border-stone-700">Sheet 2 Centerfold (P4+P5)</a>
         </div>
     </footer>
 
